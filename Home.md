@@ -17,10 +17,10 @@ Welcome to the BackEnd-ITW wiki!
   이슈 등록하는 방법: 
     1. 제목: [] 할일 
       ex) 새로운 코드를 작성할 때 - [Add] 메인페이지 네브바 추가
-      수정: [Feat]
-      삭제: [Delete] 
-      리팩토링: [Refactor}
-      버그: [버그]
+      - 기능 추가: [Add]
+      - 버그 수정: [Fix]
+      - 삭제: [Delete] 
+      - 리팩토링: [Refactor]
     2. 내용: 구체적으로 무슨 내용인지 작성
     
     
